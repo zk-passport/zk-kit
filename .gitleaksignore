@@ -1,0 +1,10 @@
+# gitleaks ignore list: fingerprints (commit:file:rule:line) of findings the secret scan skips.
+# Every entry was reviewed on 2026-12-02: false positives and test fixtures only; real secrets are never listed here.
+# A new finding is not covered by this file; triage it before adding a line.
+
+# false positive: vendored Yarn release bundle (.yarn/releases/yarn-4.1.0.cjs)
+c1fb04d36bd40106da3057a4fd8d968dfa1f26dc:.yarn/releases/yarn-4.1.0.cjs:aws-access-token:149
+c1fb04d36bd40106da3057a4fd8d968dfa1f26dc:.yarn/releases/yarn-4.1.0.cjs:generic-api-key:567
+
+# false positive: code identifier (packages/groth16/src/zkey-utils.ts)
+0dc08b804cd3b09aa2de879c5f4e935695007a67:packages/groth16/src/zkey-utils.ts:generic-api-key:36
